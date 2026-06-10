@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aurex Transport — Premium transport in Morocco: Marrakech airport transfers, tours, weddings, and private chauffeur services." />
+  <title>Aurex Transport | Premium Transport Services in Morocco</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- =========================================================
+    Tracking Pixels
+    Paste your active pixel scripts below.
+    Keep each provider inside its marked section for easier updates.
+  ========================================================== -->
+
+  <!-- Facebook Pixel: paste Facebook/Meta Pixel script here -->
+
+  <!-- Google Pixel / Google Tag: paste Google Ads or Google Analytics tag here -->
+
+  <!-- TikTok Pixel: paste TikTok Pixel script here -->
+
+  <!-- End Tracking Pixels -->
+</head>
+<body>
+  <!-- Tracking Pixel noscript fallbacks: paste provider <noscript> blocks here if supplied -->
+
+  <div class="edit-banner" id="editBanner" hidden>
+    <span class="edit-banner__dot"></span>
+    <span data-i18n="edit.banner">Edit mode is on — click any highlighted text to change it. Changes save automatically.</span>
+    <button type="button" class="edit-banner__reset" id="resetContent" data-i18n="edit.reset">Reset to defaults</button>
+  </div>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p data-editable data-key="topbar.text" data-i18n="topbar.text">Premium transport in Morocco — call us today</p>
+      <div class="topbar__actions">
+        <span class="morocco-badge" aria-label="Morocco">
+          <span class="morocco-badge__flag" aria-hidden="true">★</span>
+          <span data-i18n="topbar.morocco">Morocco</span>
+        </span>
+        <a href="#booking" class="topbar__cta">
+          <span data-editable data-key="topbar.cta" data-i18n="topbar.cta">Book Online</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="logo" aria-label="Aurex Transport home">
+        <span class="logo__mark">A</span>
+        <span class="logo__text">
+          <span data-editable data-key="brand.name">Aurex</span>
+          <span data-editable data-key="brand.tagline" data-i18n="brand.tagline">Transport</span>
+        </span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#home" data-i18n="nav.home">Home</a></li>
+        <li class="nav__dropdown">
+          <a href="#fleet" data-i18n="nav.fleet">Our Fleet</a>
+          <ul class="nav__sub">
+            <li><a href="#vehicle-vito">Mercedes Vito Van</a></li>
+            <li><a href="#vehicle-e-class">Mercedes Class E</a></li>
+            <li><a href="#vehicle-prado">Toyota Prado TX</a></li>
+            <li><a href="#vehicle-sprinter">Mercedes Sprinter</a></li>
+          </ul>
+        </li>
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#about" data-i18n="nav.about">About Us</a></li>
+        <li><a href="#booking" class="nav__cta" data-i18n="nav.booking">Booking</a></li>
+      </ul>
+      <div class="nav__tools">
+        <div class="lang-switcher" id="langSwitcher">
+          <button type="button" class="lang-switcher__toggle" id="langToggle" aria-haspopup="listbox" aria-expanded="false" aria-label="Choose language">
+            <span class="lang-switcher__flag" id="langFlag" aria-hidden="true">🇬🇧</span>
+            <span id="langLabel">En</span>
+            <span class="lang-switcher__chevron" aria-hidden="true">▾</span>
+          </button>
+          <ul class="lang-switcher__menu" id="langMenu" role="listbox" hidden></ul>
+        </div>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__slider" id="heroSlider">
+        <div class="hero__slide hero__slide--car is-active" style="background-image: url('assets/images/hero-first-car-background.png')">
+          <div class="hero__overlay"></div>
+          <div class="container hero__slide-content">
+            <p class="hero__label" data-editable data-key="hero.s1.label" data-i18n="hero.s1.label">Online Booking</p>
+            <h1 data-editable data-key="hero.s1.title" data-i18n="hero.s1.title">Travel Comfortably on Every Journey</h1>
+            <p data-editable data-key="hero.s1.desc" data-i18n="hero.s1.desc">Book today — reliable transport across Marrakech and Morocco for airport transfers, tours, and private travel.</p>
+            <a href="#booking" class="btn btn--primary" data-editable data-key="hero.s1.btn" data-i18n="hero.s1.btn">Book Today</a>
+          </div>
+        </div>
+        <div class="hero__slide hero__slide--car" style="background-image: url('assets/images/hero-slideshow-vclass-marrakech.png')">
+          <div class="hero__overlay"></div>
+          <div class="container hero__slide-content">
+            <p class="hero__label" data-editable data-key="hero.s5.label" data-i18n="hero.s5.label">Marrakech Luxury Ride</p>
+            <h1 data-editable data-key="hero.s5.title" data-i18n="hero.s5.title">Mercedes V-Class in Marrakech</h1>
+            <p data-editable data-key="hero.s5.desc" data-i18n="hero.s5.desc">Enjoy premium private transport from Jemaa el-Fnaa to every destination across Morocco.</p>
+            <a href="#booking" class="btn btn--primary" data-editable data-key="hero.s5.btn" data-i18n="hero.s5.btn">Reserve This Ride</a>
+          </div>
+        </div>
+        <div class="hero__slide hero__slide--car" style="background-image: url('assets/images/hero-slideshow-vclass-marrakech.png')">
+          <div class="hero__overlay"></div>
+          <div class="container hero__slide-content">
+            <p class="hero__label" data-editable data-key="hero.s2.label" data-i18n="hero.s2.label">Airport Transfers</p>
+            <h1 data-editable data-key="hero.s2.title" data-i18n="hero.s2.title">Marrakech Menara Airport Transfer</h1>
+            <p data-editable data-key="hero.s2.desc" data-i18n="hero.s2.desc">Your driver meets you at Marrakech Menara Airport — fast, comfortable rides to your riad, hotel, or meeting.</p>
+            <a href="#booking" class="btn btn--primary" data-editable data-key="hero.s2.btn" data-i18n="hero.s2.btn">Get a Quote</a>
+          </div>
+        </div>
+        <div class="hero__slide hero__slide--car" style="background-image: url('assets/images/mercedes-vclass-marrakech.png')">
+          <div class="hero__overlay"></div>
+          <div class="container hero__slide-content">
+            <p class="hero__label" data-editable data-key="hero.s3.label" data-i18n="hero.s3.label">Private Chauffeur</p>
+            <h1 data-editable data-key="hero.s3.title" data-i18n="hero.s3.title">Premium Transport Across Morocco</h1>
+            <p data-editable data-key="hero.s3.desc" data-i18n="hero.s3.desc">From Marrakech to Casablanca, Agadir, and beyond — professional drivers and luxury vehicles.</p>
+            <a href="#services" class="btn btn--primary" data-editable data-key="hero.s3.btn" data-i18n="hero.s3.btn">Our Services</a>
+          </div>
+        </div>
+        <div class="hero__slide hero__slide--car" style="background-image: url('assets/images/hero-slideshow-vclass-marrakech.png')">
+          <div class="hero__overlay"></div>
+          <div class="container hero__slide-content">
+            <p class="hero__label" data-editable data-key="hero.s4.label" data-i18n="hero.s4.label">Premium Fleet</p>
+            <h1 data-editable data-key="hero.s4.title" data-i18n="hero.s4.title">Our Black &amp; Gold Transport Fleet</h1>
+            <p data-editable data-key="hero.s4.desc" data-i18n="hero.s4.desc">Mercedes sedans, vans, SUVs, and Sprinter minibuses — ready for airport transfers, tours, and private travel across Morocco.</p>
+            <a href="#fleet" class="btn btn--primary" data-editable data-key="hero.s4.btn" data-i18n="hero.s4.btn">View Fleet</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero__controls">
+        <button type="button" class="hero__arrow hero__arrow--prev" id="heroPrev" aria-label="Previous slide">&lsaquo;</button>
+        <div class="hero__dots" id="heroDots"></div>
+        <button type="button" class="hero__arrow hero__arrow--next" id="heroNext" aria-label="Next slide">&rsaquo;</button>
+      </div>
+    </section>
+
+    <section class="highlights">
+      <div class="container highlights__grid">
+        <article class="highlight-card">
+          <div class="highlight-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 8h1a4 4 0 010 8h-1"/><path d="M3 8h14v9a4 4 0 01-4 4H7a4 4 0 01-4-4V8z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>
+          </div>
+          <h3 data-editable data-key="highlights.1.title" data-i18n="highlights.1.title">Airport Transfers</h3>
+          <p data-editable data-key="highlights.1.desc" data-i18n="highlights.1.desc">Available on short notice</p>
+        </article>
+        <article class="highlight-card">
+          <div class="highlight-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
+          </div>
+          <h3 data-editable data-key="highlights.2.title" data-i18n="highlights.2.title">Corporate Events</h3>
+          <p data-editable data-key="highlights.2.desc" data-i18n="highlights.2.desc">Easily arranged</p>
+        </article>
+        <article class="highlight-card">
+          <div class="highlight-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 7H4a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
+          </div>
+          <h3 data-editable data-key="highlights.3.title" data-i18n="highlights.3.title">Business Meetings</h3>
+          <p data-editable data-key="highlights.3.desc" data-i18n="highlights.3.desc">You will arrive on time</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="intro section">
+      <div class="container intro__inner">
+        <h2 data-editable data-key="intro.title" data-i18n="intro.title">Transport Services</h2>
+        <p class="intro__lead" data-editable data-key="intro.lead" data-i18n="intro.lead" data-i18n-html="true">
+          Why choose <strong>Aurex Transport</strong> for your travels in Morocco?
+        </p>
+        <p data-editable data-key="intro.desc" data-i18n="intro.desc">
+          Based in Marrakech, Aurex specializes in passenger transport across Morocco — airport transfers, city tours, desert excursions, wedding events, and corporate travel. With luxury sedans, vans, and VIP minibuses, every journey is safe, comfortable, and on time.
+        </p>
+      </div>
+    </section>
+
+    <section class="features section section--alt" id="services">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <h2 data-editable data-key="features.title" data-i18n="features.title">Why Choose Aurex Transport?</h2>
+        </div>
+        <div class="features__grid">
+          <article class="feature-box">
+            <div class="feature-box__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3 data-editable data-key="features.1.title" data-i18n="features.1.title">Easy Online Booking</h3>
+            <p data-editable data-key="features.1.desc" data-i18n="features.1.desc">Book your ride in a few clicks. Choose pickup, destination, date, and vehicle — no endless phone calls required.</p>
+          </article>
+          <article class="feature-box">
+            <div class="feature-box__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+            <h3 data-editable data-key="features.2.title" data-i18n="features.2.title">Professional Drivers</h3>
+            <p data-editable data-key="features.2.desc" data-i18n="features.2.desc">Experienced, punctual drivers who know every route. They welcome you with a smile and ensure comfort throughout the journey.</p>
+          </article>
+          <article class="feature-box">
+            <div class="feature-box__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h11v10H3z"/><path d="M14 10h4l3 3v4h-7V10z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+            </div>
+            <h3 data-editable data-key="features.3.title" data-i18n="features.3.title">Large Vehicle Fleet</h3>
+            <p data-editable data-key="features.3.desc" data-i18n="features.3.desc">A wide choice of luxury sedans, vans, SUVs, and VIP minibuses — all in black with gold branding — at competitive rates.</p>
+          </article>
+          <article class="feature-box">
+            <div class="feature-box__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+            </div>
+            <h3 data-editable data-key="features.4.title" data-i18n="features.4.title">Secure TPE Payment</h3>
+            <p data-editable data-key="features.4.desc" data-i18n="features.4.desc">Pay securely with our onboard TPE card terminal. Simplicity, speed, and full transparency guaranteed.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="fleet section" id="fleet">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <h2 data-editable data-key="fleet.title" data-i18n="fleet.title">Our Transport Fleet</h2>
+          <p class="section__desc" data-editable data-key="fleet.desc" data-i18n="fleet.desc">
+            Black luxury vehicles with gold branding — sedans, vans, SUVs, and VIP minibuses for Marrakech airport transfers, Morocco tours, and corporate travel.
+          </p>
+        </div>
+
+        <div class="carousel" id="fleetCarousel">
+          <button type="button" class="carousel__btn carousel__btn--prev" data-carousel-prev aria-label="Previous">&lsaquo;</button>
+          <div class="carousel__track" data-carousel-track>
+            <article class="vehicle-card" id="vehicle-vito">
+              <div class="vehicle-card__img">
+                <img src="assets/images/vehicles/mercedes-vito.png" alt="Mercedes Vito Van" loading="lazy" />
+              </div>
+              <div class="vehicle-card__body">
+                <h3 data-editable data-key="fleet.v2.name">Mercedes Vito Van</h3>
+                <span class="vehicle-card__divider" aria-hidden="true"></span>
+                <ul class="vehicle-card__specs">
+                  <li data-editable data-key="fleet.v2.s1" data-i18n="fleet.v2.s1">1 – 7 Passengers</li>
+                  <li data-editable data-key="fleet.v2.s2" data-i18n="fleet.v2.s2">+7 Baggage</li>
+                  <li data-editable data-key="fleet.v2.s3" data-i18n="fleet.v1.s3">Free Wi-Fi</li>
+                </ul>
+                <a href="#booking" class="btn btn--outline btn--sm" data-i18n="btn.bookOnline">Book Online</a>
+              </div>
+            </article>
+            <article class="vehicle-card" id="vehicle-e-class">
+              <div class="vehicle-card__img">
+                <img src="assets/images/vehicles/mercedes-e-class.png" alt="Mercedes Class E" loading="lazy" />
+              </div>
+              <div class="vehicle-card__body">
+                <h3 data-editable data-key="fleet.v1.name">Mercedes Class E</h3>
+                <span class="vehicle-card__divider" aria-hidden="true"></span>
+                <ul class="vehicle-card__specs">
+                  <li data-editable data-key="fleet.v1.s1" data-i18n="fleet.v1.s1">3 Passengers</li>
+                  <li data-editable data-key="fleet.v1.s2" data-i18n="fleet.v1.s2">3 Baggage</li>
+                  <li data-editable data-key="fleet.v1.s3" data-i18n="fleet.v1.s3">Free Wi-Fi</li>
+                </ul>
+                <a href="#booking" class="btn btn--outline btn--sm" data-i18n="btn.bookOnline">Book Online</a>
+              </div>
+            </article>
+            <article class="vehicle-card" id="vehicle-prado">
+              <div class="vehicle-card__img">
+                <img src="assets/images/vehicles/toyota-prado.png" alt="Toyota Prado TX" loading="lazy" />
+              </div>
+              <div class="vehicle-card__body">
+                <h3 data-editable data-key="fleet.v3.name">Toyota Prado TX</h3>
+                <span class="vehicle-card__divider" aria-hidden="true"></span>
+                <ul class="vehicle-card__specs">
+                  <li data-editable data-key="fleet.v3.s1" data-i18n="fleet.v3.s1">5 Passengers</li>
+                  <li data-editable data-key="fleet.v3.s2" data-i18n="fleet.v3.s2">+5 Baggage</li>
+                  <li data-editable data-key="fleet.v3.s3" data-i18n="fleet.v1.s3">Free Wi-Fi</li>
+                </ul>
+                <a href="#booking" class="btn btn--outline btn--sm" data-i18n="btn.bookOnline">Book Online</a>
+              </div>
+            </article>
+            <article class="vehicle-card" id="vehicle-sprinter">
+              <div class="vehicle-card__img">
+                <img src="assets/images/vehicles/mercedes-sprinter.png" alt="Mercedes Sprinter" loading="lazy" />
+              </div>
+              <div class="vehicle-card__body">
+                <h3 data-editable data-key="fleet.v4.name">Mercedes Sprinter</h3>
+                <span class="vehicle-card__divider" aria-hidden="true"></span>
+                <ul class="vehicle-card__specs">
+                  <li data-editable data-key="fleet.v4.s1" data-i18n="fleet.v4.s1">1 – 17 Passengers</li>
+                  <li data-editable data-key="fleet.v4.s2" data-i18n="fleet.v4.s2">+17 Baggage</li>
+                  <li data-editable data-key="fleet.v4.s3" data-i18n="fleet.v1.s3">Free Wi-Fi</li>
+                </ul>
+                <a href="#booking" class="btn btn--outline btn--sm" data-i18n="btn.bookOnline">Book Online</a>
+              </div>
+            </article>
+          </div>
+          <button type="button" class="carousel__btn carousel__btn--next" data-carousel-next aria-label="Next">&rsaquo;</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials section">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <h2 data-editable data-key="testimonials.title" data-i18n="testimonials.title">What Our Clients Say</h2>
+        </div>
+        <div class="testimonial-slider" id="testimonialSlider">
+          <button type="button" class="carousel__btn carousel__btn--prev" data-testimonial-prev aria-label="Previous">&lsaquo;</button>
+          <div class="testimonial-slider__track">
+            <blockquote class="testimonial is-active">
+              <span class="testimonial__quote">&ldquo;</span>
+              <p data-editable data-key="testimonials.q1.text" data-i18n="testimonials.q1.text">Excellent service. Our driver was waiting at arrival and took us straight to the hotel. The vehicle was very comfortable and clean with plenty of room for our luggage. Exactly what we needed after a long flight.</p>
+              <footer data-editable data-key="testimonials.q1.author" data-i18n="testimonials.q1.author">— James Mitchell, Business Traveler</footer>
+            </blockquote>
+            <blockquote class="testimonial">
+              <span class="testimonial__quote">&ldquo;</span>
+              <p data-editable data-key="testimonials.q2.text" data-i18n="testimonials.q2.text">Aurex handled transport for our corporate event flawlessly. Punctual drivers, spotless vehicles, and professional service from start to finish.</p>
+              <footer data-editable data-key="testimonials.q2.author" data-i18n="testimonials.q2.author">— Sarah Chen, Event Manager</footer>
+            </blockquote>
+            <blockquote class="testimonial">
+              <span class="testimonial__quote">&ldquo;</span>
+              <p data-editable data-key="testimonials.q3.text" data-i18n="testimonials.q3.text">We used Aurex for our wedding day transport. The Sprinter was perfect for the whole family — elegant, spacious, and on time. Highly recommended.</p>
+              <footer data-editable data-key="testimonials.q3.author" data-i18n="testimonials.q3.author">— Fatima &amp; Omar, Wedding Clients</footer>
+            </blockquote>
+          </div>
+          <button type="button" class="carousel__btn carousel__btn--next" data-testimonial-next aria-label="Next">&rsaquo;</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section section--alt" id="about">
+      <div class="container about__grid">
+        <div class="about__image">
+          <img src="assets/images/mercedes-vito-interior.png" alt="Mercedes Vito luxury interior — Aurex Transport" loading="lazy" />
+        </div>
+        <div class="about__content">
+          <h2 data-editable data-key="about.title" data-i18n="about.title">About Us</h2>
+          <p data-editable data-key="about.p1" data-i18n="about.p1">
+            Our transport agency in Marrakech specializes in airport transfers, Morocco tours, desert excursions, wedding events, and corporate travel.
+          </p>
+          <p data-editable data-key="about.p2" data-i18n="about.p2">
+            With a premium fleet of black Mercedes and Toyota vehicles, Aurex Transport offers the ultimate comfort for tourists and business travelers visiting Morocco.
+          </p>
+          <a href="#booking" class="btn btn--primary" data-i18n="btn.bookOnline">Book Online</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container cta-banner__inner">
+        <div class="cta-banner__text">
+          <h2 data-editable data-key="cta.title" data-i18n="cta.title">Book online today and travel comfortably on your next trip in Morocco</h2>
+          <p>
+            <span data-editable data-key="cta.phone-label" data-i18n="cta.phone-label">Call us:</span>
+            <strong data-editable data-key="contact.phone">+212 6 33 19 20 00</strong>
+            <span data-editable data-key="cta.or" data-i18n="cta.or">or Email:</span>
+            <strong data-editable data-key="contact.email">contact@aurextransport.ma</strong>
+          </p>
+        </div>
+        <a href="#booking" class="btn btn--primary btn--lg" data-editable data-key="cta.btn" data-i18n="cta.btn">Book Online</a>
+      </div>
+    </section>
+
+    <section class="booking section" id="booking">
+      <div class="container booking__grid">
+        <div class="booking__info">
+          <h2 data-editable data-key="booking.title" data-i18n="booking.title">Online Reservation</h2>
+          <p data-editable data-key="booking.desc" data-i18n="booking.desc">Fill in the form below and our team will confirm your booking within one business day.</p>
+          <div class="booking__contact">
+            <div class="booking__item">
+              <span class="booking__label" data-i18n="form.label.phone">Phone</span>
+              <span data-editable data-key="booking.phone" data-i18n="booking.phone">+212 6 33 19 20 00 — Mon–Sun, 8am to 7pm</span>
+            </div>
+            <div class="booking__item">
+              <span class="booking__label" data-i18n="form.label.email">Email</span>
+              <span data-editable data-key="booking.email">contact@aurextransport.ma</span>
+            </div>
+            <div class="booking__item">
+              <span class="booking__label" data-i18n="form.label.address">Address</span>
+              <span data-editable data-key="contact.address">Avenue Mohammed VI, Gueliz, Marrakech 40000, Morocco</span>
+            </div>
+          </div>
+        </div>
+        <form class="booking__form" id="contactForm">
+          <div class="form__row">
+            <div class="form__group">
+              <label for="name" data-i18n="form.label.name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Ahmed Benali" data-i18n-placeholder="form.placeholder.name" required />
+            </div>
+            <div class="form__group">
+              <label for="phone" data-i18n="form.label.phoneField">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="+212 6 00 00 00 00" data-i18n-placeholder="form.placeholder.phone" />
+            </div>
+          </div>
+          <div class="form__group">
+            <label for="email" data-i18n="form.label.email">Email</label>
+            <input type="email" id="email" name="email" placeholder="john@company.com" data-i18n-placeholder="form.placeholder.email" required />
+          </div>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="date" data-i18n="form.label.date">Pickup Date</label>
+              <input type="date" id="date" name="date" />
+            </div>
+            <div class="form__group">
+              <label for="vehicle" data-i18n="form.label.vehicle">Vehicle Type</label>
+              <select id="vehicle" name="vehicle">
+                <option>Mercedes Vito Van — 1–7 Passengers</option>
+                <option>Mercedes Class E — 3 Passengers</option>
+                <option>Toyota Prado TX — 5 Passengers</option>
+                <option>Mercedes Sprinter — 1–17 Passengers</option>
+              </select>
+            </div>
+          </div>
+          <div class="form__group">
+            <label for="destination" data-i18n="form.label.destination">Destination</label>
+            <input type="text" id="destination" name="destination" placeholder="Marrakech, Casablanca, Agadir…" data-i18n-placeholder="form.placeholder.destination" />
+          </div>
+          <div class="form__group">
+            <label for="message" data-i18n="form.label.message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Additional details..." data-i18n-placeholder="form.placeholder.message"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" data-i18n="form.submit">Submit Booking</button>
+          <p class="form__note" id="formNote" hidden data-i18n="form.note">Thank you! Your booking request has been received.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col">
+        <h4 data-editable data-key="footer.col1.title" data-i18n="footer.col1.title">Who We Are</h4>
+        <p data-editable data-key="footer.col1.text" data-i18n="footer.col1.text">
+          Aurex Transport offers private chauffeur services, Marrakech airport transfers, Morocco tours, and corporate transport. From luxury sedans to VIP minibuses, we serve travelers across Morocco.
+        </p>
+      </div>
+      <div class="footer__col">
+        <h4 data-editable data-key="footer.col2.title" data-i18n="footer.col2.title">Contact Us</h4>
+        <ul class="footer__contact">
+          <li>
+            <strong data-editable data-key="footer.phone">+212 6 33 19 20 00</strong>
+            <span data-editable data-key="footer.hours" data-i18n="footer.hours">Monday – Sunday, 8:00am to 7:00pm</span>
+          </li>
+          <li>
+            <strong data-editable data-key="footer.email">contact@aurextransport.ma</strong>
+            <span data-editable data-key="footer.reply" data-i18n="footer.reply">We reply as soon as possible.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="year"></span> <span data-editable data-key="footer.company">Aurex Transport SARL</span> — <span data-i18n="footer.morocco">Morocco.</span> <span data-i18n="footer.rights">All Rights Reserved.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/212633192000" class="float-btn float-btn--whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <button type="button" class="float-btn float-btn--edit edit-toggle" id="editToggle" aria-pressed="false" title="Toggle edit mode">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+  </button>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/lang.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
